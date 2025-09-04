@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        body {
+            background-color: olivedrab;
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        h2 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 300px;
+            background-color: orangered;
+        }
+
+        .link {
+            font-size: 3rem;
+            text-transform: capitalize;
+            display: inline-block;
+            position: relative;
+            overflow: hidden;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .frist .link::after {
+            content: attr(data-swipe-text);
+            position: absolute;
+            display: block;
+            left: 0;
+            width: 100%;
+            bottom: -100%;
+            transition: bottom 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        .frist .link:hover::after {
+            bottom: 0;
+        }
+
+        .text {
+            display: block;
+            transition: transform 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        .frist .link:hover .text {
+            transform: translateY(-100%);
+        }
+    </style>
+    <h2 class="frist">
+        <a class="link" data-swipe-text="Changeing  Text">
+            <span class="text">Swipe text Effect</span>
+        </a>
+    </h2>
+</body>
+
+</html>
