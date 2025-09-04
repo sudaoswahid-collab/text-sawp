@@ -28,8 +28,8 @@
             font-size: 3rem;
             text-transform: capitalize;
             display: inline-block;
-            position: relative;
             overflow: hidden;
+            position: relative;
             color: #fff;
             text-decoration: none;
         }
@@ -38,14 +38,14 @@
             content: attr(data-swipe-text);
             position: absolute;
             display: block;
-            left: 0;
-            width: 100%;
-            bottom: -100%;
-            transition: bottom 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            left: -100%;
+            right: 0;
+            top: 0;
+            transition: left 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
         }
 
         .frist .link:hover::after {
-            bottom: 0;
+            left: 0;
         }
 
         .text {
